@@ -1,11 +1,11 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Personnages](https://github.com/rambarde/rambarde/wiki#personnages) > [Théodore](https://github.com/rambarde/rambarde/wiki/Théodore) > [Morceaux](https://github.com/rambarde/rambarde/wiki/Morceaux)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Personnages](https://github.com/DedeLeBorgne/RambardeWiki/wiki#personnages) > [Théodore](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Théodore) > [Morceaux](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Morceaux)
 ## Définition
 
-Les morceaux sont les aptitudes que [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore) utilise en [combat](https://github.com/rambarde/rambarde/wiki/Combat). 
+Les morceaux sont les aptitudes que [Théodore](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Th%C3%A9odore) utilise en [combat](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Combat). 
 
-Le joueur a à sa disposition des morceaux innés, disponibles en permanence (effets simples, généralistes), et des morceaux dépendant de l'[instrument](https://github.com/rambarde/rambarde/wiki/Instruments) équipé (effets spécialisés, puissants).
+Le joueur a à sa disposition des morceaux innés, disponibles en permanence (effets simples, généralistes), et des morceaux dépendant de l'[instrument](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Instruments) équipé (effets spécialisés, puissants).
 
-Lorsqu'ils sont placés sur la [partition](https://github.com/rambarde/rambarde/wiki/Partition), les morceaux de Tier 1 occupent un slot, tandis que ceux de Tier 2 et 3 occupent deux slots. Chaque morceau ne peut être utilisé qu'une seule fois par tour, à l'exception des morceaux innés de Tier 1 s'ils ont été équipés deux fois (voir paragraphe suivant).
+Lorsqu'ils sont placés sur la [partition](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Partition), les morceaux de Tier 1 occupent un slot, tandis que ceux de Tier 2 et 3 occupent deux slots. Chaque morceau ne peut être utilisé qu'une seule fois par tour, à l'exception des morceaux innés de Tier 1 s'ils ont été équipés deux fois (voir paragraphe suivant).
 
 ## Affichage
 
@@ -18,7 +18,7 @@ Les compétences et morceaux doivent s'afficher de la façon suivante :
 
 ## Morceaux innés
 
-Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier. Chaque morceau de Tier 1 peut être sélectionné jusqu'à deux fois (et ainsi être utilisé deux fois par tour), tandis que ceux de Tier 2 et 3 ne peuvent être sélectionnés qu'une seule fois. Le joueur peut changer les morceaux équipés par Théodore à [la Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2), dans le [menu Théodore](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#menu-th%C3%A9odore).
+Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier. Chaque morceau de Tier 1 peut être sélectionné jusqu'à deux fois (et ainsi être utilisé deux fois par tour), tandis que ceux de Tier 2 et 3 ne peuvent être sélectionnés qu'une seule fois. Le joueur peut changer les morceaux équipés par Théodore à [la Guilde™](https://github.com/DedeLeBorgne/RambardeWiki/wiki/La-Guilde%E2%84%A2), dans le [menu Théodore](https://github.com/DedeLeBorgne/RambardeWiki/wiki/La-Guilde%E2%84%A2#menu-th%C3%A9odore).
 
 <table>
     <tbody>
@@ -314,7 +314,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
 
 ## Morceaux de Transe
 
-Lorsque la jauge de Transe de Théodore est pleine, le morceau de Transe devient disponible et peut être placé dans la partition lors de la [phase composition](https://github.com/rambarde/rambarde/wiki/Combat#phase-composition). Le morceau de Transe disponible au cours de chaque [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) dépend de la combinaison des types des deux instruments transportés par Théodore.
+Lorsque la jauge de Transe de Théodore est pleine, le morceau de Transe devient disponible et peut être placé dans la partition lors de la [phase composition](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Combat#phase-composition). Le morceau de Transe disponible au cours de chaque [expédition](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Exp%C3%A9ditions) dépend de la combinaison des types des deux instruments transportés par Théodore.
 
 Les morceaux de Transe ne sont pas des mélodies jouées par le joueur. Lorsqu'elles sont utilisées, leurs effets s'activent automatiquement. Les morceaux de Transe sont toujours joués seuls (on ne peut pas jouer au cours d'un même tour un morceau de Transe ET un autre morceau).
 
