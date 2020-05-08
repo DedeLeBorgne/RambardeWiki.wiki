@@ -1,13 +1,13 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Phases de jeu](https://github.com/rambarde/rambarde/wiki#phases-de-jeu) > [Expéditions](https://github.com/rambarde/rambarde/wiki/Expéditions)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Phases de jeu](https://github.com/DedeLeBorgne/RambardeWiki/wiki#phases-de-jeu) > [Expéditions](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Expéditions)
 ## Définition
 
-Les expéditions sont les aventures menées par les [clients](https://github.com/rambarde/rambarde/wiki/Clients), choisies par le joueur lors de la phase de préparation à [la Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2).
+Les expéditions sont les aventures menées par les [clients](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients), choisies par le joueur lors de la phase de préparation à [la Guilde™](https://github.com/DedeLeBorgne/RambardeWiki/wiki/La-Guilde%E2%84%A2).
 
-Lors des expéditions, les clients et le joueur devront faire face à des [combats](https://github.com/rambarde/rambarde/wiki/Combat) et à divers évènements.
+Lors des expéditions, les clients et le joueur devront faire face à des [combats](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Combat) et à divers évènements.
 
 ## Déroulement
 
-Les expéditions sont une suite de [combats](https://github.com/rambarde/rambarde/wiki/Combat). Remporter un combat permet au joueur de progresser dans l'expédition. Il se déplace sur la carte jusqu'au combat suivant. 
+Les expéditions sont une suite de [combats](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Combat). Remporter un combat permet au joueur de progresser dans l'expédition. Il se déplace sur la carte jusqu'au combat suivant. 
 
 De temps à autre, deux routes seront proposées au joueur, celui-ci devra alors en choisir une avant de passer au combat suivant. Parmi les routes proposées, une seule se conforme aux règles normales, l'autre sera soumise à une règle spéciale parmi : 
 ### Haut-Bois
@@ -31,14 +31,14 @@ Le joueur aura connaissance à l'avance de la difficulté relative des différen
 
 ![Mockup choix de chemins en expédition](https://imagizer.imageshack.com/img921/7160/1RHfxq.jpg)
 
-Les combats peuvent être entrecoupés d'[évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires). Il y a des [dialogues](https://github.com/rambarde/rambarde/wiki/Dialogues) pendant les expéditions.
+Les combats peuvent être entrecoupés d'[évènements aléatoires](https://github.com/DedeLeBorgne/RambardeWiki/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires). Il y a des [dialogues](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Dialogues) pendant les expéditions.
 
 Si le joueur remporte le dernier combat de l'expédition (généralement un boss), celle-ci est réussie. Si tous les clients sont épuisés au cours d'un combat ou d'un évènement aléatoire, l'expédition se solde par un échec. Au cours d'une expédition, les clients ne reviennent pas “à la vie” entre deux combats une fois épuisés.
 
 
 ## Récompenses
 
-À la fin d'une expédition, le joueur reçoit de l'[or](https://github.com/rambarde/rambarde/wiki/Or) en fonction de la réussite ou l'échec de l'expédition (critère principal), et de la satisfaction des clients.
+À la fin d'une expédition, le joueur reçoit de l'[or](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Or) en fonction de la réussite ou l'échec de l'expédition (critère principal), et de la satisfaction des clients.
 * Chaque client donne une certaine quantité d'or en fonction de l'avancement dans l'expédition si celle-ci échoue.
 * Les paiements peuvent augmentés ou réduits en fonction des évènements aléatoires.
 * Si un client est venu avec une envie et que celle-ci a été respecté, il donne plus d'or.
@@ -49,7 +49,7 @@ Si le joueur remporte le dernier combat de l'expédition (généralement un boss
 
 ## Amélioration des parcours
 
-Chaque expédition prend place dans un [parcours](https://github.com/rambarde/rambarde/wiki/Parcours) (un environnement, par exemple une forêt, une grotte...). Lors de la phase de préparation à la Guilde™, le joueur peut dépenser de l'or pour améliorer un parcours, modifiant de nombreux paramètres de chaque expédition se déroulant dans ce parcours :
+Chaque expédition prend place dans un [parcours](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Parcours) (un environnement, par exemple une forêt, une grotte...). Lors de la phase de préparation à la Guilde™, le joueur peut dépenser de l'or pour améliorer un parcours, modifiant de nombreux paramètres de chaque expédition se déroulant dans ce parcours :
 * Difficulté
 * Durée
 * Récompenses
