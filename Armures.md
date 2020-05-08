@@ -1,11 +1,11 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Équipements et items](https://github.com/rambarde/rambarde/wiki#%C3%89quipement-et-items) > [Armures](https://github.com/rambarde/rambarde/wiki/Armures)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Équipements et items](https://github.com/DedeLeBorgne/RambardeWiki/wiki#%C3%89quipement-et-items) > [Armures](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Armures)
 ## Définition
 
-Les armures sont un type d'équipement attribué aux [clients](https://github.com/rambarde/rambarde/wiki/Clients). À chaque [classe](https://github.com/rambarde/rambarde/wiki/Classes) est associé un type d'arme spécifique : le joueur ne peut donc pas équiper n'importe quelle arme à n'importe quel client.
+Les armures sont un type d'équipement attribué aux [clients](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients). À chaque [classe](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Classes) est associé un type d'arme spécifique : le joueur ne peut donc pas équiper n'importe quelle arme à n'importe quel client.
 
-Les armures ont une influence sur les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) des clients. Elles peuvent augmenter l’endurance, la protection, voire plus. 
+Les armures ont une influence sur les [statistiques](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Statistiques) des clients. Elles peuvent augmenter l’endurance, la protection, voire plus. 
 
-**SI ON A LE TEMPS**, elles peuvent également offrir une résistance à certains [statuts](https://github.com/rambarde/rambarde/wiki/Statuts), et de manière générale ajouter des effets passifs spécifiques pour chaque armure. Dans ce cas le tableau sera mis à jour avec les passifs et des bonus de statistiques différents.
+**SI ON A LE TEMPS**, elles peuvent également offrir une résistance à certains [statuts](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Statuts), et de manière générale ajouter des effets passifs spécifiques pour chaque armure. Dans ce cas le tableau sera mis à jour avec les passifs et des bonus de statistiques différents.
 
 ## Déblocage dans la boutique
 Les armes ont des "tiers", qu'on peut représenter in game par exemple par des étoiles ou par des couleurs de loot. Les tiers définissent quand est-ce qu'ils apparaissent dans la boutique : 
