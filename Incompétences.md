@@ -1,9 +1,9 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Personnages](https://github.com/rambarde/rambarde/wiki#personnages) > [Clients](https://github.com/rambarde/rambarde/wiki/Clients) > [Incompétences](https://github.com/rambarde/rambarde/wiki/Incomp%C3%A9tences)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Personnages](https://github.com/DedeLeBorgne/RambardeWiki/wiki#personnages) > [Clients](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients) > [Incompétences](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Incomp%C3%A9tences)
 ## Définition
 
-Une incompétence est une case sur la [roue des compétences](https://github.com/rambarde/rambarde/wiki/Roue-des-comp%C3%A9tences) des [clients](https://github.com/rambarde/rambarde/wiki/Clients). Elle est représentée par un ☠️. Quand un client tombe sur cette compétence, un malus est choisi aléatoirement parmi la liste ci-dessous.
+Une incompétence est une case sur la [roue des compétences](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Roue-des-comp%C3%A9tences) des [clients](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients). Elle est représentée par un ☠️. Quand un client tombe sur cette compétence, un malus est choisi aléatoirement parmi la liste ci-dessous.
 
-Les [monstres](https://github.com/rambarde/rambarde/wiki/Monstres) n'ont pas d'incompétence.
+Les [monstres](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Monstres) n'ont pas d'incompétence.
 
 Idée visuelle : 
 ![Schéma incompétence](http://imageshack.com/a/img924/6831/tlrBDJ.png)
