@@ -1,6 +1,6 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Personnages](https://github.com/rambarde/rambarde/wiki#personnages) > [Clients](https://github.com/rambarde/rambarde/wiki/Clients) > [Traits](https://github.com/rambarde/rambarde/wiki/Traits)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Personnages](https://github.com/DedeLeBorgne/RambardeWiki/wiki#personnages) > [Clients](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients) > [Traits](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Traits)
 ## Définition
-Chaque [client](https://github.com/rambarde/rambarde/wiki/Clients) se voit attribuer un, et un seul, trait de personnalité lors de sa création. 
+Chaque [client](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients) se voit attribuer un, et un seul, trait de personnalité lors de sa création. 
 
 Un trait représente un effet passif qui peut être positif ou négatif. Un client ne peut pas changer son trait.
 
@@ -102,7 +102,7 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
 ## Envies
 Les envies peuvent remplacer un trait. Un client a donc soit un trait, soit une envie.
 
-Une envie représente un objectif secondaire. Si l'objectif est accompli, le joueur reçoit un bonus d'[or](https://github.com/rambarde/rambarde/wiki/Or) de la part de ce client à la fin de l'expédition.
+Une envie représente un objectif secondaire. Si l'objectif est accompli, le joueur reçoit un bonus d'[or](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Or) de la part de ce client à la fin de l'expédition.
 ## Liste des envies
 <table>
     <tr>
