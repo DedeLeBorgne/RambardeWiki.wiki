@@ -1,9 +1,9 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Personnages](https://github.com/rambarde/rambarde/wiki#personnages) > [Clients](https://github.com/rambarde/rambarde/wiki/Clients)/[Monstres](https://github.com/rambarde/rambarde/wiki/Monstres) > [Compétences](https://github.com/rambarde/rambarde/wiki/Compétences)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Personnages](https://github.com/DedeLeBorgne/RambardeWiki/wiki#personnages) > [Clients](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients)/[Monstres](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Monstres) > [Compétences](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Compétences)
 ## Définition
 
-Une compétence est une aptitude pouvant être utilisée par un [client](https://github.com/rambarde/rambarde/wiki/Clients) ou un [monstre](https://github.com/rambarde/rambarde/wiki/Monstres) en [combat](https://github.com/rambarde/rambarde/wiki/Combat).
+Une compétence est une aptitude pouvant être utilisée par un [client](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients) ou un [monstre](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Monstres) en [combat](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Combat).
 
-Il existe également des compétences négatives, les [incompétences](https://github.com/rambarde/rambarde/wiki/Incomp%C3%A9tences).
+Il existe également des compétences négatives, les [incompétences](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Incomp%C3%A9tences).
 
 ## Affichage
 
