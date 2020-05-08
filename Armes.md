@@ -1,11 +1,11 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Équipements et items](https://github.com/rambarde/rambarde/wiki#%C3%89quipement-et-items) > [Armes](https://github.com/rambarde/rambarde/wiki/Armes)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Équipements et items](https://github.com/DedeLeBorgne/RambardeWiki/wiki#%C3%89quipement-et-items) > [Armes](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Armes)
 ## Définition
 
-Les armes sont un type d'équipement attribué aux [clients](https://github.com/rambarde/rambarde/wiki/Clients). À chaque [classe](https://github.com/rambarde/rambarde/wiki/Classes) est associé un type d'arme spécifique : le joueur ne peut donc pas équiper n'importe quelle arme à n'importe quel client.
+Les armes sont un type d'équipement attribué aux [clients](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients). À chaque [classe](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Classes) est associé un type d'arme spécifique : le joueur ne peut donc pas équiper n'importe quelle arme à n'importe quel client.
 
-Les armes ont une influence sur les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) des clients. Elles peuvent augmenter l'attaque, la précision, le taux de critique, voire plus. 
+Les armes ont une influence sur les [statistiques](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Statistiques) des clients. Elles peuvent augmenter l'attaque, la précision, le taux de critique, voire plus. 
 
-**SI ON A LE TEMPS**, certaines armes peuvent avoir des effets passifs ou infliger des [statuts](https://github.com/rambarde/rambarde/wiki/Statuts) aux ennemis attaqués par le client équipé. Dans ce cas le tableau sera mis à jour avec les passifs et des bonus de statistiques différents.
+**SI ON A LE TEMPS**, certaines armes peuvent avoir des effets passifs ou infliger des [statuts](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Statuts) aux ennemis attaqués par le client équipé. Dans ce cas le tableau sera mis à jour avec les passifs et des bonus de statistiques différents.
 
 ## Déblocage dans la boutique
 Les armes ont des "tiers", qu'on peut représenter in game par exemple par des étoiles ou par des couleurs de loot. Les tiers définissent quand est-ce qu'ils apparaissent dans la boutique : 
@@ -13,7 +13,7 @@ Les armes ont des "tiers", qu'on peut représenter in game par exemple par des �
 * T1 = disponible dès le début, peu cher
 * T2 = débloqué en même temps que La Ballade Nocturne, plus cher
 * T3 = débloqué en endgame, très cher
-* Sp = Spécial, pas disponible en boutique, objet qu'on peut uniquement obtenir dans un [événement aléatoire](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires)
+* Sp = Spécial, pas disponible en boutique, objet qu'on peut uniquement obtenir dans un [événement aléatoire](https://github.com/DedeLeBorgne/RambardeWiki/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires)
 
 ## Liste complète des armes (sans les passifs)
 ### Armes pour les Stratèges (Capitaines et Paladins)
