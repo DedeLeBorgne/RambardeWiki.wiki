@@ -1,24 +1,24 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Phases de jeu](https://github.com/rambarde/rambarde/wiki#phases-de-jeu) > [Expéditions](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) > [Parcours](https://github.com/rambarde/rambarde/wiki/Parcours)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Phases de jeu](https://github.com/DedeLeBorgne/RambardeWiki/wiki#phases-de-jeu) > [Expéditions](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Exp%C3%A9ditions) > [Parcours](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Parcours)
 ## Définition
 
-Les parcours sont les lieux où sont organisées les [expéditions](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions).
+Les parcours sont les lieux où sont organisées les [expéditions](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Exp%C3%A9ditions).
 
 À chaque parcours est associé un décor, un environnement (forêt, grotte...). Possiblement, ces **décors sont évolutifs** dans un même environnement pour montrer l’évolution dans l’expédition. _Exemple : La forêt commence par être classique, puis devient automnale au fur et à mesure de l’expédition._
 
 
-Les parcours peuvent être déverrouillés et améliorés à la [Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2).
+Les parcours peuvent être déverrouillés et améliorés à la [Guilde™](https://github.com/DedeLeBorgne/RambardeWiki/wiki/La-Guilde%E2%84%A2).
 
 ## Parcours
 
 * **Le Haut Bois** : Environnement débloqué dès le début du jeu. C'est une forêt dans laquelle La Guilde™ organise des expéditions depuis longtemps. Il y a beaucoup de faux éléments de décors et les combats sont essentiellement contre des faux monstres. (couleurs chaudes jaune/vert)
-* **La Ballade Nocturne** : Similaire à la forêt mais avec une ambiance glauque, des éclairages sombres, version "maléfique" du Haut Bois. Environnement déblocable après avoir rempli [certaines conditions](https://github.com/rambarde/rambarde/wiki/Scénario#walkthrough). C'est un environnement fraîchement découverte par La Guilde™, qui y organise ses premières expéditions. Les combats sont essentiellement contre des vrais monstres. 
+* **La Ballade Nocturne** : Similaire à la forêt mais avec une ambiance glauque, des éclairages sombres, version "maléfique" du Haut Bois. Environnement déblocable après avoir rempli [certaines conditions](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Scénario#walkthrough). C'est un environnement fraîchement découverte par La Guilde™, qui y organise ses premières expéditions. Les combats sont essentiellement contre des vrais monstres. 
 
 Idées supplémentaires (qui ne seront pas dans la vertical slice) :
 * Le Tombour : C'est une crypte fraîchement découverte par La Guilde™, qui y organise ses premières expéditions. Il n'y a aucun faux élément de décor et les combats sont essentiellement contre des vrais monstres. (couleurs froides gris/bleu)
 * Plage à l’aube avec le jour qui se lève (couleurs chaudes orangées)
 * Zone de neige puis ruines glaciales (couleurs froides bleutées)
 
-## Embranchements possibles (pré-visualisables dans le [menu expéditions de La Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#%EF%B8%8F-menu-exp%C3%A9ditions))
+## Embranchements possibles (pré-visualisables dans le [menu expéditions de La Guilde™](https://github.com/DedeLeBorgne/RambardeWiki/wiki/La-Guilde%E2%84%A2#%EF%B8%8F-menu-exp%C3%A9ditions))
 ### Expédition de niveau 1 (4 combats)
 ![Embranchement 1-1](http://imageshack.com/a/img921/6614/yChm2Y.png)
 
