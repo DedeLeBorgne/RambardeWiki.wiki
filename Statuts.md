@@ -1,12 +1,12 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Phases de jeu](https://github.com/rambarde/rambarde/wiki#phases-de-jeu) > [Expéditions](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) > [Combats](https://github.com/rambarde/rambarde/wiki/Combat) > [Statuts](https://github.com/rambarde/rambarde/wiki/Statuts)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Phases de jeu](https://github.com/DedeLeBorgne/RambardeWiki/wiki#phases-de-jeu) > [Expéditions](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Exp%C3%A9ditions) > [Combats](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Combat) > [Statuts](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Statuts)
 
 ## Définition
 
-Un statut est une altération passive infligée à un [client](https://github.com/rambarde/rambarde/wiki/Clients) ou à un [monstre](https://github.com/rambarde/rambarde/wiki/Monstres) lors d'un [combat](https://github.com/rambarde/rambarde/wiki/Combat).
+Un statut est une altération passive infligée à un [client](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients) ou à un [monstre](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Monstres) lors d'un [combat](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Combat).
 
-Les différents statuts sont de durée variable (fixe, jusqu'à guérison, jusqu'à la fin de l'[expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions)...). Tous les statuts non permanents tick down à la fin du tour du combattant affecté (à l'exception de _Marqué_, _Grâce_, _Invisible_ et _Riposte_).
+Les différents statuts sont de durée variable (fixe, jusqu'à guérison, jusqu'à la fin de l'[expédition](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Exp%C3%A9ditions)...). Tous les statuts non permanents tick down à la fin du tour du combattant affecté (à l'exception de _Marqué_, _Grâce_, _Invisible_ et _Riposte_).
 
-Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) ou le comportement des monstres et clients.
+Les statuts peuvent affecter les [statistiques](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Statistiques) ou le comportement des monstres et clients.
 
 ## Liste complète des statuts
 
