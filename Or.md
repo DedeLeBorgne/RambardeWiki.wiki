@@ -1,4 +1,4 @@
-[Home](https://github.com/rambarde/rambarde/wiki) > [Équipements et items](https://github.com/rambarde/rambarde/wiki#%C3%89quipement-et-items) > [Or](https://github.com/rambarde/rambarde/wiki/Or)
+[Home](https://github.com/DedeLeBorgne/RambardeWiki/wiki) > [Équipements et items](https://github.com/DedeLeBorgne/RambardeWiki/wiki#%C3%89quipement-et-items) > [Or](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Or)
 
 ## Définition
 L'or est la ressource principale du jeu.
@@ -7,7 +7,7 @@ L'or est la ressource principale du jeu.
 
 ### Récompense de fin d'expédition
 
-Chaque [client](https://github.com/rambarde/rambarde/wiki/Clients) récompense [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore) à la fin d'une [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) en fonction de leur réussite, du [parcours](https://github.com/rambarde/rambarde/wiki/Parcours) et de son niveau. Les récompenses pour chaque client qui n'est pas épuisé lorsque l'expédition est réussie sont : 
+Chaque [client](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Clients) récompense [Théodore](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Th%C3%A9odore) à la fin d'une [expédition](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Exp%C3%A9ditions) en fonction de leur réussite, du [parcours](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Parcours) et de son niveau. Les récompenses pour chaque client qui n'est pas épuisé lorsque l'expédition est réussie sont : 
 * Haut Bois (niveau 1) : 400 par client
 * Haut Bois (niveau 2) : 600 par client
 * La Ballade Nocturne (niveau 1) : 700 par client
@@ -41,7 +41,7 @@ Les clients peuvent arriver avec une envie particulière. Si cette envie est acc
 Si l'expédition est un échec et qu'une envie est respectée, le joueur ne reçoit que la moitié de la récompense.
 
 ### Évènements aléatoires
-Certains [évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires) apportent une récompense supplémentaire à la fin de l'expédition, indépendamment de la progression de chaque client, ou de la réussite ou non de l'expédition.
+Certains [évènements aléatoires](https://github.com/DedeLeBorgne/RambardeWiki/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires) apportent une récompense supplémentaire à la fin de l'expédition, indépendamment de la progression de chaque client, ou de la réussite ou non de l'expédition.
 
 On différencie récompenses immédiates et paiements supplémentaires. Dans le premier cas, certains évènements (comme "Le marchand ambulant") provoquent un gain ou une perte d'or qui s'applique immédiatement (sur les réserves d'or de la Guilde). Ce gain ou cette perte est notée dans l'écran de récompenses en fin d'expédition. Dans le deuxième cas, certains évènements (comme "Les brigands malveillants") augmentent ou réduisent la somme d'or qu'un ou plusieurs clients donneront à la fin de l'expédition. Ce bonus ou ce malus ne s'applique qu'après le calcul de la récompense "de base" (après division en cas d'épuisement ou d'échec) sur les récompenses d'un client. Un client donne toujours au minimum 0 or.
 
@@ -61,7 +61,7 @@ En résumé, pour calculer la récompense de chaque client :
 ## Utilisation
 
 ### Achat d'équipement
-Il est possible d'acheter de l'équipement ([armes](https://github.com/rambarde/rambarde/wiki/Armes), [armures](https://github.com/rambarde/rambarde/wiki/Armures) et [instruments](https://github.com/rambarde/rambarde/wiki/Instruments)) : 
+Il est possible d'acheter de l'équipement ([armes](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Armes), [armures](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Armures) et [instruments](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Instruments)) : 
 * Armes / Armures T1 : 250 or
 * Armes / Armures T2 : 600 or
 * Armes / Armures T3 : 1500 or
@@ -70,7 +70,7 @@ Il est possible d'acheter de l'équipement ([armes](https://github.com/rambarde/
 Chaque arme et armure ne peut être achetée que trois fois au maximum. Chaque instrument ne peut être acheté qu'une seule fois.
 
 ### Amélioration des parcours
-Chaque parcours peut être [amélioré](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions#am%C3%A9lioration-des-parcours) au niveau 2 : 
+Chaque parcours peut être [amélioré](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Exp%C3%A9ditions#am%C3%A9lioration-des-parcours) au niveau 2 : 
 * Haut Bois niveau 2 : 2000 or
 * La Ballade Nocturne niveau 2 : 6000 or
 
