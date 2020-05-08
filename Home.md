@@ -4,8 +4,8 @@ Ce wiki fait office de Game Design Document. D'ici, vous pouvez accéder à tout
 
 
 ## Univers
-- Le [scénario](https://github.com/rambarde/rambarde/wiki/Sc%C3%A9nario)
-- Le [lexique](https://github.com/rambarde/rambarde/wiki/Lexique)
+- Le [scénario](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Sc%C3%A9nario)
+- Le [lexique](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Lexique)
 
 ## Phases de jeu
 - La [Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2)
