@@ -28,6 +28,6 @@
 
 **[Expédition](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Exp%C3%A9ditions) :** Aventure menée par les clients décidée par le joueur
 
-**[Parcours](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Parcours):** Décor/Archétype de décor pour les expéditions
+**[Parcours](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Parcours) :** Décor/Archétype de décor pour les expéditions
 
-**[Statut](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Statuts):** Altération passive infligée à un client ou un monstre en combat
+**[Statut](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Statuts) :** Altération passive infligée à un client ou un monstre en combat
