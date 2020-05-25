@@ -4,4 +4,6 @@ Patrice est le Concierge-Éclaireur de [La Guilde™](https://github.com/DedeLeB
 
 Il est maniaque.
 
+Le joueur interagit avec ce personnage lors de cinématiques et de certains événements aléatoires.
+
 Il va être kidnappé et remplacé par [un imposteur](https://github.com/DedeLeBorgne/RambardeWiki/wiki/Patrice-%3F).
