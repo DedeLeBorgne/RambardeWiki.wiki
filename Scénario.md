@@ -10,10 +10,8 @@ Les Veilleurs de la Guilde™ et leur Superviseur sont des personnes expériment
 À mesure qu'il poursuit son travail, Théodore fait une découverte qui changera à jamais le cours de sa vie. Cachées dans l'ombre et profitant de la paresse des autorités compétentes au cours des dernières années, les forces du mal retrouvent leur force. Brutalement, des créatures imprévues débarquent au milieu des expéditions. Cela attire l'attention du barde, Théodore voyant là un moyen de revivre sa gloire d'antan par le biais de ses clients, de faire florir son commerce ainsi que de faire la lumière sur toute cette histoire.
 
 ## Plot
-Kass participe en secret à la ré-invocation de Gora car cela améliore son business (+ de dangers = expéditions plus dangereuses = plus impressionnantes = plus de réputation). Sa cupidité déforme ses idéaux. 
-
-< à compléter >
-
+Au fur et à mesure du jeu, de vrais monstres apparaissent dans les expéditions, et le joueur découvre que c'est en réalité Kass qui est derrière tout ça. Elle participe en secret à la ré-invocation de Gora car cela améliore son business. En effet, augmenter le danger des expéditions avec des vrais monstres rend également les expéditions plus impressionnantes pour les clients, ce qui garantit leur satisfaction et la réputation de l'entreprise. Kass est un personnage qui voit ses idéaux déformés par sa cupidité. 
+Théodore doit l'arrêter, pour assurer la sécurité de ce monde de la menace des forces du Mal. Il finira donc par affronter Kass et Gora dans le combat de boss final.
 
 ## Walkthrough
 
